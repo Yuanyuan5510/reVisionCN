@@ -4,4 +4,4 @@ author: "Yecho"
 main: "revision.ReVision"
 description: "reVision 简体中文版（原作者：Slava0135），带来焕然一新的 Mindustry 游戏体验"
 version: "14.1"
-minGameVersion: 160
+minGameVersion: 156
