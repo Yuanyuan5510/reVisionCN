@@ -1,8 +1,7 @@
 name: "revision"
-displayName: "reVision"
-author: "Slava0135"
+displayName: "reVisionCN"
+author: "Yecho"
 main: "revision.ReVision"
-description: "Install for fresh and revised mindustry experience"
+description: "reVision 简体中文版（原作者：Slava0135），带来焕然一新的 Mindustry 游戏体验"
 version: "14.1"
-minGameVersion: 154
-
+minGameVersion: 160

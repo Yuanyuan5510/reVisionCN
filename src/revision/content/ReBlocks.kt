@@ -49,14 +49,14 @@ class ReBlocks {
                     with(Items.copper, 125, Items.lead, 100, Items.graphite, 50, Items.titanium, 50)
                 )
                 size = 3
-                craftTime = 60f
+                craftTime = 30f
                 liquidCapacity = 120f
                 craftEffect = Fx.steam
                 ambientSound = Sounds.loopMachine
                 hasPower = true
                 hasLiquids = true
                 hasItems = true
-                outputLiquid = LiquidStack(Liquids.water, 1f)
+                outputLiquid = LiquidStack(Liquids.water, 2f)
                 outputItem = ItemStack(Items.thorium, 1)
                 consumePower(1f)
                 consumeItem(Items.coal, 2)
@@ -74,7 +74,7 @@ class ReBlocks {
                     DrawDefault(),
                 )
                 size = 3
-                craftTime = 30f
+                craftTime = 15f
                 liquidCapacity = 120f
                 craftEffect = Fx.pickup
                 ambientSound = Sounds.loopMachine
@@ -94,14 +94,14 @@ class ReBlocks {
                     DrawDefault(),
                 )
                 size = 2
-                craftTime = 20f
+                craftTime = 10f
                 liquidCapacity = 60f
                 craftEffect = Fx.steam
                 ambientSound = Sounds.loopSteam
                 hasPower = true
                 hasLiquids = true
                 hasItems = true
-                outputLiquid = LiquidStack(Liquids.water, 0.2f)
+                outputLiquid = LiquidStack(Liquids.water, 0.4f)
                 consumePower(0.25f)
                 consumeItem(ReItems.snowball, 1)
             }
@@ -124,7 +124,7 @@ class ReBlocks {
                 requirements(Category.production, with(Items.scrap, 4))
                 size = 1
                 tier = 2
-                drillTime = 600f
+                drillTime = 300f
                 hasLiquids = false
                 liquidBoostIntensity = 1f
                 drawMineItem = false
@@ -150,7 +150,7 @@ class ReBlocks {
             sieve = GenericCrafter("sieve").apply {
                 requirements(Category.crafting, with(Items.copper, 35))
                 size = 1
-                craftTime = 60f
+                craftTime = 30f
                 craftEffect = Fx.pulverize
                 ambientSound = Sounds.door
                 hasPower = false
@@ -163,14 +163,14 @@ class ReBlocks {
             tainter = GenericCrafter("tainter").apply {
                 requirements(Category.crafting, with(Items.copper, 75, Items.lead, 50, Items.titanium, 50))
                 size = 2
-                craftTime = 60f
+                craftTime = 30f
                 liquidCapacity = 60f
                 ambientSound = Sounds.loopSpray
                 craftEffect = Fx.pickup
                 hasPower = true
                 hasLiquids = true
                 hasItems = true
-                outputLiquid = LiquidStack(ReLiquids.pollutedWater, 0.2f)
+                outputLiquid = LiquidStack(ReLiquids.pollutedWater, 0.8f)
                 consumePower(0.5f)
                 consumeItem(Items.sporePod, 1)
                 consumeLiquid(Liquids.water, 0.2f)
@@ -222,11 +222,11 @@ class ReBlocks {
                     DrawDefault(),
                 )
                 size = 3
-                craftTime = 60f
+                craftTime = 30f
                 liquidCapacity = 240f
                 craftEffect = Fx.steam
                 ambientSound = Sounds.loopSteam
-                outputLiquid = LiquidStack(Liquids.oil, 0.25f)
+                outputLiquid = LiquidStack(Liquids.oil, 0.5f)
                 hasPower = true
                 hasLiquids = true
                 hasItems = true

@@ -29,8 +29,8 @@ open class MultiDrill(name: String) : Block(name) {
 
     val oreCount = ObjectIntMap<Item>()
 
-    val hardnessDrillMultiplier = 50f
-    val drillTime = 280f
+    val hardnessDrillMultiplier = 25f
+    val drillTime = 140f
     val liquidBoostIntensity = 1.8f
 
     val warmupSpeed = 0.01f

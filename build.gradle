@@ -8,7 +8,7 @@ buildscript{
     ext{
         kotlinVersion = "1.9.25"
         //the build number that this mod is made for
-        mindustryVersion = 'v154'
+        mindustryVersion = 'v160'
         jabelVersion = "93fde537c7"
         //windows sucks
         isWindows = System.getProperty("os.name").toLowerCase().contains("windows")
@@ -22,6 +22,10 @@ buildscript{
 
 apply plugin: "kotlin"
 
+tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).configureEach {
+    kotlinOptions.jvmTarget = "17"
+}
+
 sourceSets.main.kotlin.srcDirs = ["src"]
 
 repositories{
@@ -30,11 +34,11 @@ repositories{
     maven{ url = 'https://www.jitpack.io' }
 }
 
-//java 8 backwards compatibility flag
+//java 17 compatibility flag
 allprojects{
     tasks.withType(JavaCompile).tap {
         configureEach {
-            options.compilerArgs.addAll(['--release', '8'])
+            options.compilerArgs.addAll(['--release', '17'])
         }
     }
 }
