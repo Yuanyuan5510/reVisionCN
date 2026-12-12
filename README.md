@@ -2,7 +2,7 @@
 
 # V14 - 支持 Mindustry v160（简体中文）
 
-本分支为 reVisionCN：基于上游 reVision 14.1（原目标 Mindustry v154）的简体中文版，目标游戏版本 **Mindustry v160**，编译目标 **Java 17**。
+本分支为 reVisionCN：基于上游 reVision 14.1（原目标 Mindustry v154）的简体中文版，目标游戏版本 **Mindustry v156**，编译目标 **Java 17**。
 
 游戏内文本位于 [assets/bundles/bundle.properties](assets/bundles/bundle.properties)，仅提供简体中文。
 
